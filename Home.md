@@ -46,7 +46,7 @@
 
 3. 安装依赖：
    ```bash
-   pnpm install
+   pnpm run install:selab
    ```
 
 4. 启动开发服务器：
