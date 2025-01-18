@@ -51,7 +51,7 @@
 
 4. 启动开发服务器：
    ```bash
-   pnpm dev
+   pnpm run docs:dev
    ```
 
 5. 在浏览器中打开：
